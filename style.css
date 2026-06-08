@@ -1,0 +1,131 @@
+body{
+margin:0;
+font-family:Arial;
+transition:0.3s;
+background:#f4f9f9;
+}
+
+/* HEADER */
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#008080;
+color:white;
+padding:15px;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+/* HERO */
+.hero{
+height:80vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:linear-gradient(#008080,#00b894);
+color:white;
+text-align:center;
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:10px;
+padding:20px;
+}
+
+/* CARD */
+.card{
+background:#fff;
+padding:15px;
+border-radius:10px;
+text-align:center;
+}
+
+/* BUTTON */
+button{
+padding:10px;
+background:#008080;
+color:white;
+border:none;
+cursor:pointer;
+border-radius:5px;
+}
+
+/* FLOATING BUTTONS */
+.emergency-btn{
+position:fixed;
+top:80px;
+right:10px;
+background:red;
+color:white;
+padding:10px;
+border-radius:10px;
+text-decoration:none;
+}
+
+.whatsapp-btn{
+position:fixed;
+bottom:20px;
+right:10px;
+background:#25D366;
+color:white;
+padding:12px;
+border-radius:50px;
+text-decoration:none;
+}
+
+/* CHATBOT */
+#chatbot-box{
+position:fixed;
+bottom:20px;
+left:20px;
+width:300px;
+}
+
+#chat-header{
+background:#008080;
+color:white;
+padding:10px;
+cursor:pointer;
+}
+
+#chat-body{
+display:none;
+background:white;
+border:1px solid #ccc;
+}
+
+#chat-messages{
+height:120px;
+overflow:auto;
+padding:10px;
+}
+
+/* VOICE BUTTON */
+#voice-btn{
+width:100%;
+background:orange;
+}
+
+/* LOGIN */
+.login{
+padding:20px;
+background:#eee;
+margin:20px;
+}
+
+/* DARK MODE */
+.dark{
+background:#111;
+color:white;
+}

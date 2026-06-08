@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KIRA Clinic - Full System</title>
+
+<link rel="stylesheet" href="style.css">
+
+<meta name="description" content="KIRA Clinic Full Hospital System">
+</head>
+
+<body>
+
+<!-- EMERGENCY -->
+<a href="tel:+250788123456" class="emergency-btn">🚨 Emergency</a>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/250788123456" class="whatsapp-btn">💬 WhatsApp</a>
+
+<header>
+<h1>KIRA Clinic</h1>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#doctors">Doctors</a>
+<a href="#appointment">Appointment</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<button onclick="toggleDarkMode()">🌙</button>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+<h2>Welcome to KIRA Clinic</h2>
+<p>AI Powered Hospital System</p>
+<button onclick="scrollToAppointment()">Book Appointment</button>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h2>Services</h2>
+<div class="grid">
+<div>Treatment</div>
+<div>Lab Testing</div>
+<div>Vaccination</div>
+<div>Emergency Care</div>
+</div>
+</section>
+
+<!-- PRICING -->
+<section>
+<h2>Pricing</h2>
+<p>Consultation - 5,000 RWF</p>
+<p>Lab Test - 10,000 RWF</p>
+<p>Vaccination - 8,000 RWF</p>
+</section>
+
+<!-- DOCTORS -->
+<section id="doctors">
+<h2>Doctors</h2>
+
+<div class="grid">
+<div class="card">
+<h3>Dr. James</h3>
+<button onclick="bookDoctor('Dr. James')">Book</button>
+</div>
+
+<div class="card">
+<h3>Dr. Sarah</h3>
+<button onclick="bookDoctor('Dr. Sarah')">Book</button>
+</div>
+</div>
+</section>
+
+<!-- APPOINTMENT -->
+<section id="appointment">
+<h2>Book Appointment</h2>
+
+<form id="appointmentForm">
+
+<input type="text" name="name" placeholder="Full Name" required>
+<input type="email" name="email" placeholder="Email" required>
+<input type="text" name="phone" placeholder="Phone (MTN)" required>
+
+<select name="service">
+<option>Treatment</option>
+<option>Lab Test</option>
+<option>Vaccination</option>
+</select>
+
+<input type="date" name="date">
+<input type="time" name="time">
+
+<input type="number" name="amount" placeholder="Payment (RWF)">
+
+<button type="submit">Submit Booking</button>
+
+</form>
+</section>
+
+<!-- MAP -->
+<section>
+<h2>Location</h2>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18"
+width="100%" height="250"></iframe>
+</section>
+
+<!-- TESTIMONIALS -->
+<section>
+<h2>Testimonials</h2>
+<p>⭐⭐⭐⭐⭐ Great service</p>
+<p>⭐⭐⭐⭐⭐ Professional doctors</p>
+</section>
+
+<!-- CHATBOT + VOICE -->
+<div id="chatbot-box">
+
+<div id="chat-header" onclick="toggleChat()">
+🤖 KIRA AI Doctor
+</div>
+
+<div id="chat-body">
+
+<div id="chat-messages"></div>
+
+<div id="chat-input-area">
+<input id="chat-input" placeholder="Ask doctor...">
+<button onclick="sendMessage()">Send</button>
+</div>
+
+<button onclick="startVoice()" id="voice-btn">🎤 Talk to Doctor</button>
+
+</div>
+</div>
+
+<!-- LOGIN -->
+<div class="login">
+<h3>Admin Login</h3>
+<input placeholder="Username">
+<input type="password" placeholder="Password">
+<button>Login</button>
+</div>
+
+<footer>
+<p>© 2026 KIRA Clinic System</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
